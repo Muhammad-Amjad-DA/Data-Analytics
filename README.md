@@ -3,6 +3,8 @@
 This repository contains a Power BI dashboard project built using Excel data.  
 It demonstrates skills in **data preparation, visualization, and insight generation**.
 
+![Dashboard](screenshots/dashboard.png)
+
 ---
 
 ## 📂 Project Structure
@@ -26,11 +28,6 @@ It demonstrates skills in **data preparation, visualization, and insight generat
 ## 🛠 Tools Used
 - Microsoft Excel  
 - Power BI  
-
----
-
-## 📸 Dashboard Preview
-![Dashboard](screenshots/dashboard.png)
 
 ---
 
